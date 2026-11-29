@@ -103,7 +103,8 @@ body {
 
 .dropdown,
 .dropdown1,
-.dropdown2 {
+.dropdown2,
+.dropdown3 {
   position: relative;
   display: inline-block;
 }
@@ -6136,4 +6137,146 @@ form button {
 #scrollDisplay10 {
   scale: 0;
   transition: scale 0.5s ease-in-out, transform 0.3s;
+}
+/* games portfolio */
+.dropdown-content3 {
+  display: none;
+  position: absolute;
+  min-width: 200px;
+  color: white;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  background-color: rgba(54, 54, 54, 0.95);
+  left: 200px;
+  top: 0px;
+}
+
+.dropdown3:hover .dropdown-content3 {
+  display: block;
+}
+
+.item-video {
+  background: #1e1e1e !important;
+  overflow: hidden;
+}
+
+.item-video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.item-highlight-14 {
+  background: linear-gradient(135deg, rgba(85, 52, 38), #c98f78) !important;
+  overflow: hidden;
+}
+
+.item-highlight-15 {
+  background-image: url("Images/level_castle-view.webp") !important;
+}
+
+.item-highlight-16 {
+  background-image: url("Images/pepper_home.png") !important;
+}
+
+/* screenshot gallery used by the Level Design and PepperBot pages */
+.shot-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.shot-gallery.two-col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 700px) {
+  .shot-gallery.two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.shot-gallery figure {
+  margin: 0;
+}
+
+.shot-gallery img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(85, 52, 38, 25%);
+}
+
+.shot-gallery.contain img {
+  object-fit: contain;
+  background: #FEF1E6;
+}
+
+.shot-gallery figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-weight: 600;
+  color: rgba(85, 52, 38);
+}
+
+.feature-list li {
+  margin-bottom: 8px;
+}
+
+.wip-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #FEF1E6;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+
+a.item:hover .wip-label {
+  writing-mode: horizontal-tb;
+  transform: none;
+  font-size: 1.5rem;
+}
+
+.wip-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 300px;
+  border: 2px dashed rgba(85, 52, 38, 50%);
+  border-radius: 8px;
+  color: rgba(85, 52, 38);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* end games portfolio */
+
+/* keep submenus attached to the menu edge so the hover never breaks */
+.dropdown-content .dropdown1,
+.dropdown-content .dropdown2,
+.dropdown-content .dropdown3 {
+  display: block;
+  width: 100%;
+}
+
+.dropdown-content1,
+.dropdown-content2,
+.dropdown-content3 {
+  left: 100%;
 }

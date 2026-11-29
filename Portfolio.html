@@ -68,6 +68,43 @@
                     <a class="item" href="Portfolio-Content6.html">
                         <div class="item item-highlight-10"></div>
                     </a>
+                    <a class="item" href="Portfolio-Content16.html">
+                        <div class="item item-highlight-16"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <br>
+        <br>
+
+        <div class="row">
+            <div class="text-align-center"><h2 class="page-title">Games</h2></div>
+
+            <div class="portfolio-highlight">
+                <div class="gallery-wrap">
+                    <a class="item game-tile" href="Portfolio-Content11.html">
+                        <div class="item item-video">
+                            <video muted loop playsinline preload="metadata" src="Videos/Game_DonutDisturb.mp4#t=30"></video>
+                        </div>
+                    </a>
+                    <a class="item game-tile" href="Portfolio-Content12.html">
+                        <div class="item item-video">
+                            <video muted loop playsinline preload="metadata" src="Videos/Game_NightWard.mp4#t=3"></video>
+                        </div>
+                    </a>
+                    <a class="item game-tile" href="Portfolio-Content13.html">
+                        <div class="item item-video">
+                            <video muted loop playsinline preload="metadata" src="Videos/Game_DontTouchMyGrass.mp4#t=1"></video>
+                        </div>
+                    </a>
+                    <a class="item" href="Portfolio-Content15.html">
+                        <div class="item item-highlight-15"></div>
+                    </a>
+                    <a class="item" href="Portfolio-Content14.html">
+                        <div class="item item-highlight-14">
+                            <div class="wip-label"><span>BoothMate</span><small>Work in progress</small></div>
+                        </div>
+                    </a>
                 </div>
             </div>
         </div>
@@ -79,6 +116,15 @@
     </div>
     <div id="footer">
     </div>
+    <script>
+        $(document).on("mouseenter", ".game-tile", function () {
+            var v = $(this).find("video")[0];
+            if (v) { v.play().catch(function () { }); }
+        }).on("mouseleave", ".game-tile", function () {
+            var v = $(this).find("video")[0];
+            if (v) { v.pause(); }
+        });
+    </script>
 </body>
 
 </html>
