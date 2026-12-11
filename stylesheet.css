@@ -6336,6 +6336,40 @@ form button {
   aspect-ratio: 16 / 10;
 }
 
+/* a tall phone screenshot: spans two rows beside the wide shots */
+.shot-gallery figure.portrait {
+  display: flex;
+  flex-direction: column;
+  grid-row: span 2;
+}
+
+/* the frame takes the leftover height; the image is laid over it so it
+   never makes the rows taller than the wide shots beside it */
+.shot-gallery .portrait-frame {
+  position: relative;
+  flex: 1;
+  background: #FEF1E6;
+}
+
+.shot-gallery figure.portrait img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .shot-gallery figure.portrait {
+    grid-row: auto;
+  }
+
+  .shot-gallery .portrait-frame {
+    flex: none;
+    height: 70vh;
+  }
+}
+
 .shot-gallery.contain img {
   object-fit: contain;
   background: #FEF1E6;
