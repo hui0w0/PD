@@ -6313,16 +6313,23 @@ form button {
   }
 }
 
+/* image with a white caption bar underneath, matching the Design galleries */
 .shot-gallery figure {
   margin: 0;
+  background: #fff;
+  box-shadow: -2px 2px 10px 0px rgba(68, 68, 68, 0.4);
+  transition: transform 0.3s ease-in-out;
+}
+
+.shot-gallery figure:hover {
+  transform: scale(1.05);
 }
 
 .shot-gallery img {
+  display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  border-radius: 8px;
-  box-shadow: 0 4px 14px rgba(85, 52, 38, 25%);
 }
 
 .shot-gallery.contain img {
@@ -6331,10 +6338,11 @@ form button {
 }
 
 .shot-gallery figcaption {
-  margin-top: 8px;
-  text-align: center;
-  font-weight: 600;
-  color: rgba(85, 52, 38);
+  padding: 15px;
+  background: #fff;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+  color: #828282;
 }
 
 .feature-list li {
