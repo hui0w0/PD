@@ -6332,6 +6332,10 @@ form button {
   object-fit: cover;
 }
 
+.shot-gallery.ratio-16-10 img {
+  aspect-ratio: 16 / 10;
+}
+
 .shot-gallery.contain img {
   object-fit: contain;
   background: #FEF1E6;
